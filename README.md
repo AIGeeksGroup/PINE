@@ -22,6 +22,12 @@
 </p>
 
 <p align="center">
+  <a href="https://paperswithcode.co/api/v1/papers/2611.29389/leaderboard-badge-link?eval=50890">
+    <img src="https://paperswithcode.co/api/v1/papers/2611.29389/leaderboard-badge.svg?eval=50890&amp;live=1" alt="Papers with Code: PINE-H on the Sintel surface normal estimation leaderboard">
+  </a>
+</p>
+
+<p align="center">
   <img src="assets/teaser.jpg" alt="PINE teaser" width="100%">
 </p>
 
